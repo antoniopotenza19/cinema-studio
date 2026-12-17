@@ -1,0 +1,111 @@
+{
+  "format": "public_release_v2",
+  "name": "cinema-studio",
+  "version": "0.1.0",
+  "source_commit": "c5071f7848ce106915bca39fe202e75a0a630662",
+  "source_note": "public English export of the main branch; documentation reduced to README.md, effects catalog converted to CSV, figures regenerated",
+  "git_history_included": false,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "1b48258b12d8ea0200803787fd64963763b195eec0412744ebc722293b7952ec",
+      "bytes": 402
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "6ba3230ea6403e44a0b72a51a39fb8324ca2756e371837ec90f79b6ee9dabbc9",
+      "bytes": 289
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "959361e4c5056be54ca07b2758acb03fc1f0e247bd76f96528fc3681e20973a5",
+      "bytes": 1072
+    },
+    {
+      "path": "README.md",
+      "sha256": "b8301782ac0996002f99dddbab8b458f1260d039d8af7bcabfd8048995ba9c42",
+      "bytes": 14808
+    },
+    {
+      "path": "camera_test.json",
+      "sha256": "2297aa29e9c4194219a4c59539c2e4c8f3c68469ea2627acf5aefc0a3d076075",
+      "bytes": 301
+    },
+    {
+      "path": "docs/build_figures.py",
+      "sha256": "a586e57e6ca6d8b2ecf2d2157570a8ac25052ab343ab6d1c0350b4380024c366",
+      "bytes": 32306
+    },
+    {
+      "path": "docs/images/banner.svg",
+      "sha256": "d94589114ae3798da81850082331e1694dfe656c6a2cee07eb08867b1c83c2be",
+      "bytes": 19771
+    },
+    {
+      "path": "docs/images/diagram-checks.svg",
+      "sha256": "a71757f333668da6a9fed5f452006085ee1102fa1c811a31709ccfc01477a029",
+      "bytes": 18616
+    },
+    {
+      "path": "docs/images/diagram-effects.svg",
+      "sha256": "5e4cd145b030e7844d480f611afbce063d544faaaba3febd3bf4e7d317388855",
+      "bytes": 22642
+    },
+    {
+      "path": "docs/images/diagram-paths.svg",
+      "sha256": "f4e4711f5f9f33d4aa1396ce72eebcb04103dde62b451364d9099f2ad8acc734",
+      "bytes": 13786
+    },
+    {
+      "path": "docs/images/diagram-process.svg",
+      "sha256": "927f0fcf5c91f2d0cc79a827039b76b1453a8b7c7172340f93cf4118f8809db8",
+      "bytes": 19654
+    },
+    {
+      "path": "docs/images/diagram-roles.svg",
+      "sha256": "2e35293865fa613f3b419873f19bb4d69439ec2cfe89a4ff8ea83ea263097816",
+      "bytes": 21127
+    },
+    {
+      "path": "docs/images/diagram-tools.svg",
+      "sha256": "a32d0586e8d5bad550b6f8480a4af62ef809b3745de34532c3a2cd9aa55113f9",
+      "bytes": 22829
+    },
+    {
+      "path": "effects/effects.csv",
+      "sha256": "464a9587e985be3c8e2d801a24103adc543a688772abf3359e8d129027532bbd",
+      "bytes": 10218
+    },
+    {
+      "path": "example.json",
+      "sha256": "909032f37f9c4b9849d7e9b72e57a33881fd9661f5014a5006f07b0c17bf70d2",
+      "bytes": 74
+    },
+    {
+      "path": "scripts/check_camera.py",
+      "sha256": "cbd305afe1a5e31174e77381632391b7485a440c0a9bfa8fc59b41b2f98051ca",
+      "bytes": 914
+    },
+    {
+      "path": "scripts/check_export.py",
+      "sha256": "151f110c17838d39eb76a778d7dac421a7192610811ab541da1a3de65456f5cd",
+      "bytes": 1622
+    },
+    {
+      "path": "scripts/search_effects.py",
+      "sha256": "3f5ad20a0a96e005ab4ee97cc099d0b08aafe753aafd38009b251847b7556b02",
+      "bytes": 2157
+    },
+    {
+      "path": "scripts/timeline.py",
+      "sha256": "8bdee38d8df3c0bd07a971c9785c2b4240bd0fccd64f6ee665a525906e2e871a",
+      "bytes": 1801
+    },
+    {
+      "path": "team.json",
+      "sha256": "76f3e1ec95dc05252d58dd160496cbc24d57d85c130e8a3588d144e4dcfaf241",
+      "bytes": 2290
+    }
+  ],
+  "license": "MIT"
+}

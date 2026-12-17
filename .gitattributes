@@ -1,0 +1,19 @@
+# Normalise text files to LF so figures and scripts diff cleanly on every OS.
+* text=auto
+*.py text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.svg text eol=lf
+*.md text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+
+# Treat renders, scenes and media as binary in diffs and merges.
+*.blend binary
+*.exr binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.mp4 binary
+*.mov binary
+*.wav binary

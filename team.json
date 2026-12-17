@@ -1,0 +1,71 @@
+{
+  "name": "Cinema Studio",
+  "roles": [
+    {
+      "id": "director",
+      "group": "story",
+      "description": "Runs the creative interview and turns decisions into scenes and movement.",
+      "delivers": "Shot list and silent animatic"
+    },
+    {
+      "id": "creative",
+      "group": "story",
+      "description": "Guards the idea, proposes concepts and writes copy and calls to action.",
+      "delivers": "Concepts, copy and call to action"
+    },
+    {
+      "id": "social",
+      "group": "story",
+      "description": "Studies social references and prepares publishing drafts.",
+      "delivers": "Reference analysis and publishing drafts"
+    },
+    {
+      "id": "blender",
+      "group": "scene",
+      "description": "Builds scenes to scale and animates the actors.",
+      "delivers": "Versioned .blend, playblast and camera curves"
+    },
+    {
+      "id": "native-previs",
+      "group": "scene",
+      "description": "Builds local C++ tests of camera, paths and timing.",
+      "delivers": "Fixed-step native previs and pixel error report"
+    },
+    {
+      "id": "web-capture",
+      "group": "scene",
+      "description": "Drives the camera and repeatable capture of a web 3D viewer.",
+      "delivers": "Repeatable capture of a Three.js/WebGPU viewer"
+    },
+    {
+      "id": "look",
+      "group": "image",
+      "description": "Defines photographic look, lighting and visual continuity.",
+      "delivers": "Lighting, PBR materials, EXR passes and composite"
+    },
+    {
+      "id": "live-action",
+      "group": "image",
+      "description": "Plans and runs live-action shoots.",
+      "delivers": "Shoot plan, camera settings and footage"
+    },
+    {
+      "id": "editor",
+      "group": "delivery",
+      "description": "Handles pacing, graphics, sound effects and formats.",
+      "delivers": "Edit, audio cues and delivery formats"
+    },
+    {
+      "id": "sound",
+      "group": "delivery",
+      "description": "Designs sound, voices and a licensed effects library.",
+      "delivers": "Sound event list, voice, mix and separate stems"
+    },
+    {
+      "id": "qa",
+      "group": "delivery",
+      "description": "Checks the master against the brief, continuity and legibility.",
+      "delivers": "Independent check of every export"
+    }
+  ]
+}

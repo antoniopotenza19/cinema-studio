@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local settings and secrets
+.env
+.env.*
+*.local.json
+
+# Blender scenes, renders and media produced by the checks or by a project
+*.blend
+*.blend[0-9]
+*.blend@
+*.exr
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.mov
+*.wav
+
+# Operating system
+.DS_Store
+Thumbs.db

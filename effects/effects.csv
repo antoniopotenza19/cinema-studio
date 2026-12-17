@@ -1,0 +1,101 @@
+category,technique,intent,direction,check
+Camera,Locked two-shot,Complicity,Hold both faces and the table in a fixed frame.,Hands always visible
+Camera,Dolly in,Intimacy,Glide slowly toward [subject] and settle before [cue].,No axis jump
+Camera,Dolly out,Isolation,Back away from [subject] to reveal [empty space].,Clear margins
+Camera,Tracking,Accompany,Travel alongside [walker] at the same pace.,No foot sliding
+Camera,Orbit,Volume,Arc around [object] by 30 degrees at constant radius.,Profile stays distinct
+Camera,Crane up,Reveal,Rise over [obstacle] revealing [place] beyond.,Progressive occlusion
+Camera,Pedestal down,Approach a detail,Lower the camera vertically with the lens level.,Stable horizon
+Camera,Pan,Follow,Pan from [source] to [target] following [gesture].,Camera never overtakes the action
+Camera,Tilt,Discover,Tilt down from [face] to [hands] on [cue].,Readable end frame
+Camera,Handheld,Presence,Follow [subject] with slight operator breathing.,No digital jitter
+Lens,Rack focus,Move from the face to the keys,Shift focus once from [eyes] to [prop] after [line].,Lips stay sharp until the line ends
+Lens,Deep focus,Spatial relationships,Keep foreground hands and distant faces equally sharp.,Unobtrusive background
+Lens,Shallow focus,Isolate,Keep [eyes] sharp against a soft background.,Both eyes readable
+Lens,Macro,Texture,Fill the frame with [texture] under grazing light.,Believable scale
+Lens,Split diopter,Two depths,Keep [near left] and [far right] sharp across a hidden seam.,Seam hidden
+Lens,Dolly zoom,Disorientation,Dolly back while zooming in to hold [face] at fixed size.,Background perspective changes
+Lens,Telephoto,Compression,Frame [subject] from far away with a long lens.,Stacked planes without collisions
+Lens,Wide close-up,Proximity,Move a wide lens close to [object] while retaining the room.,Faces kept away from frame edges
+Lens,Optical zoom,Focus attention,Zoom gently onto [detail] from a fixed camera position.,Perspective unchanged
+Lens,Snorricam,Subjectivity,Keep the torso fixed in frame as the room sways around it.,Stable face
+Editing,Match on action,Continuous action,Cut mid-reach and resume at the same wrist angle.,Gesture never repeated
+Editing,Eyeline match,Gaze toward the phone,Cut from downward gaze to [screen] on the same axis.,Consistent direction
+Editing,Graphic match,Connect two worlds,Match [circle A] to [circle B] at the same size and position.,Centers aligned
+Editing,Shot reverse shot,Dialogue,Alternate listeners across one side of the action line.,Complementary eyelines
+Editing,Reaction shot,Irony,Hold on [listener] after the last word.,Long enough pause
+Editing,Insert,Information,Cut briefly to [detail] in its existing position.,Object stays put
+Editing,Cutaway,Ellipsis,Show [surrounding detail] while [action] continues offscreen.,Believable timing
+Editing,Parallel editing,Simultaneity,Alternate [room A] and [room B] around one shared cue.,Clocks agree
+Editing,Jump cut,Speed up,Cut out short intervals from one fixed composition.,Jumps look intentional
+Editing,Smash cut,Contrast,Cut abruptly from [quiet moment] to [impact].,Single accent
+Transitions,Occlusion wipe,Invisible cut,Let [foreground object] fully cover the lens before changing scenes.,Full coverage
+Transitions,Whip pan,Energy,Pan fast right and resume right through matching blur.,Constant direction
+Transitions,Cross dissolve,Memory,Overlap [image A] with [image B] until the latter fills the frame.,No accidental double face
+Transitions,Dip to black,Closure,Fade fully to black before revealing [next place].,Even blacks
+Transitions,Iris,Concentration,Close a circular matte around [target].,Center holds still
+Transitions,Luma wipe,Dream,Reveal the next shot through the brightest areas first.,Clean edges
+Transitions,Screen dive,Enter the dashboard,Move through [screen] and continue at equal speed in the virtual scene.,Screen bezel out of frame at the cut
+Transitions,Reflection cut,Change point of view,Match the reflected [subject] to its direct view.,Left/right orientation checked
+Transitions,Shape wipe,Graphic,Expand [shape] across the frame to uncover [scene].,Shape without gaps
+Transitions,Defocus transition,Recollection,Lose focus on [subject] and resolve on [new subject].,Single return to focus
+Time,Speed ramp,Momentum,Accelerate through [travel] and return smoothly to normal at [contact].,Contact at real speed
+Time,Slow motion,Detail,Stretch [brief action] with continuous fluid movement.,Edges without ghosting
+Time,Time lapse,Duration,Compress hours of changing shadows into [seconds].,Stable exposure
+Time,Hyperlapse,Journey,Advance in regular steps keeping [landmark] centered.,Stable center
+Time,Freeze frame,Suspension,Hold the exact frame at [event] for [duration].,Clean restart
+Time,Reverse,Anomaly,Play [action] backward from its final pose.,Reversed physics looks intentional
+Time,Bullet time,Analysis,Freeze [subject] while the viewpoint arcs around it.,Constant volume
+Time,Step printing,Fragmentation,Repeat each selected pose for [frames] frames.,Regular cadence
+Time,Seamless loop,Repetition,Return to the opening pose with matching velocity.,No duplicate frame at the seam
+Time,Time slice,Simultaneity,Show different moments across adjacent vertical strips.,Anchored geometry
+Light,Window key,Naturalness,Light [face] softly from the window on frame left.,Same side across shots
+Light,Rim light,Separation,Trace the outer edge of [subject] with backlight.,Thin outline
+Light,Negative fill,Depth,Deepen the shadow cheek while retaining texture.,Readable skin
+Light,Practical light,Motivation,Let [visible lamp] cast a warm pool on [surface].,Believable source
+Light,Gobo,Structure,Project soft blind shadows across [wall].,Consistent shadows
+Light,Volumetric rays,Depth,Reveal a narrow shaft of light in faint haze.,Blacks preserved
+Light,Silhouette,Mystery,Frame [profile] against a bright opening.,Recognizable shape
+Light,Light sweep,Product,Move a narrow reflection along [metal edge].,Reflection follows the curve
+Light,Screen glow,Notification,Let the screen lift the light under [chin] very slightly.,No global flash
+Light,Day for night,Night,Cool the ambient light and retain warm practical windows.,Believable sky and shadows
+Finishing,Film grain,Texture,Add fine moving grain strongest in midtones.,Clean text
+Finishing,Halation,Film look,Wrap bright edges with a faint warm fringe.,No glow bleeding onto faces
+Finishing,Bloom,Glow,Diffuse only the strongest highlights.,Whites keep detail
+Finishing,Lens flare,Backlight,Track a faint flare to [bright source].,Disappears when occluded
+Finishing,Vignette,Concentration,Feather a subtle exposure falloff toward the corners.,No hard frame
+Finishing,Bleach bypass,Tension,Reduce saturation and deepen contrast while preserving skin detail.,Open shadows
+Finishing,Selective color,Clue,Mute the surroundings while retaining [accent].,Stable mask
+Finishing,Monochrome,Form,Separate [subject] from background by luminance alone.,Distinct planes
+Finishing,Chromatic aberration,Stylized optics,Offset color channels slightly at outer edges.,Clean center
+Finishing,Anamorphic streak,Graphic light,Stretch [point light] into a thin horizontal streak.,Consistent axis
+Compositing,Screen replacement,Exact UI,Track the four screen corners and pin [approved UI] beneath reflections.,Text identical to the source
+Compositing,Rotoscoping,Occlusion,Mask [moving hand] above [insert].,Fingers without halos
+Compositing,Clean plate,Removal,Capture the same framing without [foreground subject].,Texture and shadows aligned
+Compositing,Camera tracking,3D insertion,Solve camera movement from fixed scene landmarks.,No drift
+Compositing,Matte painting,Extension,Extend [horizon] with matching haze and perspective.,Invisible join line
+Compositing,Parallax 2.5D,Graphic depth,Offset separated image planes according to distance.,No holes at the edges
+Compositing,Double exposure,Association,Contain [landscape] within [silhouette].,Readable profile
+Compositing,Split screen,Comparison,Synchronize [action A] and [action B] in two panels.,Events in sync
+Compositing,Displacement,Refraction,Distort only the view behind [glass].,Outer shape stays still
+Compositing,Motion blur,Fluidity,Blur moving edges along their trajectory while fixed details stay sharp.,Static text stays sharp
+Simulation,Steam,Heat,Let thin steam curl up from [plate] and dissipate.,Fixed origin
+Simulation,Dust motes,Atmosphere,Drift sparse particles through [light beam].,Varied motion
+Simulation,Rain,Weather,Let droplets collect on [glass] and merge into trails.,Uniform gravity
+Simulation,Condensation,Cold,Build tiny beads outside [cold surface].,Droplets stick
+Simulation,Cloth,Weight,Let the sleeve lag and settle after [wrist movement].,Cuff without intersection
+Simulation,Rigid bodies,Contact,Let [small objects] collide and settle after release.,No motion before contact
+Simulation,Fluid slosh,Inertia,Let liquid lag behind [moving glass] then settle.,Constant volume
+Simulation,Heat haze,Temperature,Refract the background just above [hot surface].,Stable foreground
+Simulation,Smoke,Diffusion,Let a plume rise and spread in [airflow].,Consistent origin and wind
+Simulation,Particle dissolve,Transformation,Break [object] into particles from [edge] outward.,Shape readable at the start
+Sound,J-cut,Anticipation,Bring [next sound] in before the cut.,Source revealed afterward
+Sound,L-cut,Continuity,Carry [last words] over the next image.,Final words intelligible
+Sound,Room tone,Ambience,Bridge edits with continuous low room ambience.,No gaps in the background
+Sound,Foley,Contact,Sync [material sound] exactly to [contact].,No early sounds
+Sound,Sound bridge,Connection,Morph [source A] into [source B] at a shared pitch.,Smooth transition
+Sound,Subjective mix,Dream,Ease distant chatter down as attention shifts to [target].,Dialogue still clear
+Sound,Pre-lap silence,Anticipation,Briefly lower ambience before [reveal].,No clicks
+Sound,Audio perspective,Distance,Soften highs as [source] moves behind a closed door.,Progressive distance
+Sound,Motif,Callback,Repeat [distinct sound] only when [event] returns.,Same timbre
+Sound,Ducking,Clarity,Lower [music] under speech and release gently.,No pumping

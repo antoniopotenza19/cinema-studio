@@ -1,0 +1,1 @@
+{"fps":30,"units":"m","axes":"RH_Z_UP","shots":[{"id":"test","in":0,"out":90,"lens_mm":35,"sensor_width_mm":36,"event":45,"subject":"threshold","poses":[{"frame":0,"eye":[0,-3,1.6],"target":[0,3,1.6]},{"frame":45,"eye":[0,0,1.6],"target":[0,3,1.6]},{"frame":89,"eye":[0,2,1.6],"target":[0,3,1.6]}]}]}

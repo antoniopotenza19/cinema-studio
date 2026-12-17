@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-label="Effects catalog: 100 techniques in 10 categories, each with intent, direction and check">
+<title>Effects catalog: 100 techniques in 10 categories, each with intent, direction and check</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0C121B"/><stop offset="1" stop-color="#172131"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.045"/></pattern>
+<filter id="sh" x="-10%" y="-20%" width="120%" height="150%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.32"/></filter>
+<radialGradient id="glow"><stop offset="0" stop-color="#F2B544" stop-opacity="0.13"/><stop offset="1" stop-color="#F2B544" stop-opacity="0"/></radialGradient>
+<marker id="a-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F2B544"/></marker><marker id="a-orange" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F28C38"/></marker><marker id="a-coral" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#EC7A5C"/></marker><marker id="a-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#4FC1A6"/></marker><marker id="a-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#79A6DA"/></marker><marker id="a-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#A68AD6"/></marker><marker id="a-grey" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#8D9AAC"/></marker><marker id="a-line2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#38506A"/></marker><marker id="a-mute" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#73839A"/></marker>
+
+</defs>
+<rect width="1000" height="600" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="600" rx="18" fill="url(#dots)"/>
+<rect x="32.0" y="30.0" width="22.0" height="3.0" rx="1.5" fill="#F2B544"/>
+<text x="64.0" y="36.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#F2B544" text-anchor="start" letter-spacing="1.6">EFFECTS</text>
+<text x="32.0" y="66.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F5F1E8" text-anchor="start">100 techniques in 10 categories</text>
+<text x="32.0" y="90.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#AEB9C8" text-anchor="start">Each entry has an intent, a direction to adapt and a check to run on the result.</text>
+<rect x="24.0" y="116.0" width="177.6" height="150.0" rx="12" fill="#101A26" stroke="#38506A" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="24.0" y="130.0" width="3.0" height="26.0" rx="1.5" fill="#F28C38"/>
+<text x="40.0" y="149.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F5F1E8" text-anchor="start">Camera</text>
+<text x="187.6" y="149.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#F28C38" text-anchor="end">10</text>
+<circle cx="44.0" cy="175.5" r="2.5" fill="#F28C38"/>
+<text x="54.0" y="180.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Locked two-shot</text>
+<circle cx="44.0" cy="196.5" r="2.5" fill="#F28C38"/>
+<text x="54.0" y="201.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Dolly in</text>
+<circle cx="44.0" cy="217.5" r="2.5" fill="#F28C38"/>
+<text x="54.0" y="222.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Dolly out</text>
+<text x="40.0" y="252.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="11" font-weight="500" fill="#73839A" text-anchor="start">+ 7 more</text>
+<rect x="217.6" y="116.0" width="177.6" height="150.0" rx="12" fill="#101A26" stroke="#38506A" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="217.6" y="130.0" width="3.0" height="26.0" rx="1.5" fill="#F2B544"/>
+<text x="233.6" y="149.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F5F1E8" text-anchor="start">Lens</text>
+<text x="381.2" y="149.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#F2B544" text-anchor="end">10</text>
+<circle cx="237.6" cy="175.5" r="2.5" fill="#F2B544"/>
+<text x="247.6" y="180.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Rack focus</text>
+<circle cx="237.6" cy="196.5" r="2.5" fill="#F2B544"/>
+<text x="247.6" y="201.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Deep focus</text>
+<circle cx="237.6" cy="217.5" r="2.5" fill="#F2B544"/>
+<text x="247.6" y="222.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Shallow focus</text>
+<text x="233.6" y="252.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="11" font-weight="500" fill="#73839A" text-anchor="start">+ 7 more</text>
+<rect x="411.2" y="116.0" width="177.6" height="150.0" rx="12" fill="#101A26" stroke="#38506A" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="411.2" y="130.0" width="3.0" height="26.0" rx="1.5" fill="#79A6DA"/>
+<text x="427.2" y="149.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F5F1E8" text-anchor="start">Editing</text>
+<text x="574.8" y="149.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#79A6DA" text-anchor="end">10</text>
+<circle cx="431.2" cy="175.5" r="2.5" fill="#79A6DA"/>
+<text x="441.2" y="180.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Match on action</text>
+<circle cx="431.2" cy="196.5" r="2.5" fill="#79A6DA"/>
+<text x="441.2" y="201.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Eyeline match</text>
+<circle cx="431.2" cy="217.5" r="2.5" fill="#79A6DA"/>
+<text x="441.2" y="222.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Graphic match</text>
+<text x="427.2" y="252.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="11" font-weight="500" fill="#73839A" text-anchor="start">+ 7 more</text>
+<rect x="604.8" y="116.0" width="177.6" height="150.0" rx="12" fill="#101A26" stroke="#38506A" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="604.8" y="130.0" width="3.0" height="26.0" rx="1.5" fill="#A68AD6"/>
+<text x="620.8" y="149.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F5F1E8" text-anchor="start">Transitions</text>
+<text x="768.4" y="149.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#A68AD6" text-anchor="end">10</text>
+<circle cx="624.8" cy="175.5" r="2.5" fill="#A68AD6"/>
+<text x="634.8" y="180.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Occlusion wipe</text>
+<circle cx="624.8" cy="196.5" r="2.5" fill="#A68AD6"/>
+<text x="634.8" y="201.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Whip pan</text>
+<circle cx="624.8" cy="217.5" r="2.5" fill="#A68AD6"/>
+<text x="634.8" y="222.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Cross dissolve</text>
+<text x="620.8" y="252.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="11" font-weight="500" fill="#73839A" text-anchor="start">+ 7 more</text>
+<rect x="798.4" y="116.0" width="177.6" height="150.0" rx="12" fill="#101A26" stroke="#38506A" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="798.4" y="130.0" width="3.0" height="26.0" rx="1.5" fill="#EC7A5C"/>
+<text x="814.4" y="149.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F5F1E8" text-anchor="start">Time</text>
+<text x="962.0" y="149.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#EC7A5C" text-anchor="end">10</text>
+<circle cx="818.4" cy="175.5" r="2.5" fill="#EC7A5C"/>
+<text x="828.4" y="180.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Speed ramp</text>
+<circle cx="818.4" cy="196.5" r="2.5" fill="#EC7A5C"/>
+<text x="828.4" y="201.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Slow motion</text>
+<circle cx="818.4" cy="217.5" r="2.5" fill="#EC7A5C"/>
+<text x="828.4" y="222.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Time lapse</text>
+<text x="814.4" y="252.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="11" font-weight="500" fill="#73839A" text-anchor="start">+ 7 more</text>
+<rect x="24.0" y="282.0" width="177.6" height="150.0" rx="12" fill="#101A26" stroke="#38506A" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="24.0" y="296.0" width="3.0" height="26.0" rx="1.5" fill="#F2B544"/>
+<text x="40.0" y="315.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F5F1E8" text-anchor="start">Light</text>
+<text x="187.6" y="315.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#F2B544" text-anchor="end">10</text>
+<circle cx="44.0" cy="341.5" r="2.5" fill="#F2B544"/>
+<text x="54.0" y="346.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Window key</text>
+<circle cx="44.0" cy="362.5" r="2.5" fill="#F2B544"/>
+<text x="54.0" y="367.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Rim light</text>
+<circle cx="44.0" cy="383.5" r="2.5" fill="#F2B544"/>
+<text x="54.0" y="388.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Negative fill</text>
+<text x="40.0" y="418.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="11" font-weight="500" fill="#73839A" text-anchor="start">+ 7 more</text>
+<rect x="217.6" y="282.0" width="177.6" height="150.0" rx="12" fill="#101A26" stroke="#38506A" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="217.6" y="296.0" width="3.0" height="26.0" rx="1.5" fill="#4FC1A6"/>
+<text x="233.6" y="315.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F5F1E8" text-anchor="start">Finishing</text>
+<text x="381.2" y="315.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#4FC1A6" text-anchor="end">10</text>
+<circle cx="237.6" cy="341.5" r="2.5" fill="#4FC1A6"/>
+<text x="247.6" y="346.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Film grain</text>
+<circle cx="237.6" cy="362.5" r="2.5" fill="#4FC1A6"/>
+<text x="247.6" y="367.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Halation</text>
+<circle cx="237.6" cy="383.5" r="2.5" fill="#4FC1A6"/>
+<text x="247.6" y="388.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Bloom</text>
+<text x="233.6" y="418.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="11" font-weight="500" fill="#73839A" text-anchor="start">+ 7 more</text>
+<rect x="411.2" y="282.0" width="177.6" height="150.0" rx="12" fill="#101A26" stroke="#38506A" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="411.2" y="296.0" width="3.0" height="26.0" rx="1.5" fill="#A68AD6"/>
+<text x="427.2" y="315.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F5F1E8" text-anchor="start">Compositing</text>
+<text x="574.8" y="315.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#A68AD6" text-anchor="end">10</text>
+<circle cx="431.2" cy="341.5" r="2.5" fill="#A68AD6"/>
+<text x="441.2" y="346.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Screen replacement</text>
+<circle cx="431.2" cy="362.5" r="2.5" fill="#A68AD6"/>
+<text x="441.2" y="367.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Rotoscoping</text>
+<circle cx="431.2" cy="383.5" r="2.5" fill="#A68AD6"/>
+<text x="441.2" y="388.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Clean plate</text>
+<text x="427.2" y="418.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="11" font-weight="500" fill="#73839A" text-anchor="start">+ 7 more</text>
+<rect x="604.8" y="282.0" width="177.6" height="150.0" rx="12" fill="#101A26" stroke="#38506A" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="604.8" y="296.0" width="3.0" height="26.0" rx="1.5" fill="#F28C38"/>
+<text x="620.8" y="315.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F5F1E8" text-anchor="start">Simulation</text>
+<text x="768.4" y="315.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#F28C38" text-anchor="end">10</text>
+<circle cx="624.8" cy="341.5" r="2.5" fill="#F28C38"/>
+<text x="634.8" y="346.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Steam</text>
+<circle cx="624.8" cy="362.5" r="2.5" fill="#F28C38"/>
+<text x="634.8" y="367.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Dust motes</text>
+<circle cx="624.8" cy="383.5" r="2.5" fill="#F28C38"/>
+<text x="634.8" y="388.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Rain</text>
+<text x="620.8" y="418.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="11" font-weight="500" fill="#73839A" text-anchor="start">+ 7 more</text>
+<rect x="798.4" y="282.0" width="177.6" height="150.0" rx="12" fill="#101A26" stroke="#38506A" stroke-width="1.2" filter="url(#sh)"/>
+<rect x="798.4" y="296.0" width="3.0" height="26.0" rx="1.5" fill="#79A6DA"/>
+<text x="814.4" y="315.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F5F1E8" text-anchor="start">Sound</text>
+<text x="962.0" y="315.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#79A6DA" text-anchor="end">10</text>
+<circle cx="818.4" cy="341.5" r="2.5" fill="#79A6DA"/>
+<text x="828.4" y="346.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">J-cut</text>
+<circle cx="818.4" cy="362.5" r="2.5" fill="#79A6DA"/>
+<text x="828.4" y="367.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">L-cut</text>
+<circle cx="818.4" cy="383.5" r="2.5" fill="#79A6DA"/>
+<text x="828.4" y="388.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Room tone</text>
+<text x="814.4" y="418.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="11" font-weight="500" fill="#73839A" text-anchor="start">+ 7 more</text>
+<rect x="24.0" y="452.0" width="952.0" height="130.0" rx="12" fill="#F2B544" fill-opacity="0.06" stroke="#F2B544" stroke-width="1.2" stroke-opacity="0.5"/>
+<text x="44.0" y="480.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#73839A" text-anchor="start" letter-spacing="1.6">ONE ENTRY</text>
+<text x="44.0" y="508.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F5F1E8" text-anchor="start">Rack focus</text>
+<rect x="44.0" y="522.0" width="43.6" height="20.0" rx="10.0" fill="#F2B544" fill-opacity="0.13" stroke="#F2B544" stroke-width="1" stroke-opacity="0.55"/>
+<text x="65.8" y="535.8" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="10.5" font-weight="500" fill="#F2B544" text-anchor="middle">lens</text>
+<line x1="234.0" y1="470.0" x2="234.0" y2="564.0" stroke="#38506A" stroke-width="1" stroke-linecap="round"/>
+<text x="250.0" y="480.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#F2B544" text-anchor="start" letter-spacing="1.4">INTENT</text>
+<text x="250.0" y="508.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#F5F1E8" text-anchor="start">Move from the face to</text>
+<text x="250.0" y="527.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#F5F1E8" text-anchor="start">the keys</text>
+<line x1="434.0" y1="470.0" x2="434.0" y2="564.0" stroke="#38506A" stroke-width="1" stroke-linecap="round"/>
+<text x="450.0" y="480.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#F2B544" text-anchor="start" letter-spacing="1.4">DIRECTION TO ADAPT</text>
+<text x="450.0" y="508.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#F5F1E8" text-anchor="start">Shift focus once from [eyes] to</text>
+<text x="450.0" y="527.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#F5F1E8" text-anchor="start">[prop] after [line].</text>
+<line x1="704.0" y1="470.0" x2="704.0" y2="564.0" stroke="#38506A" stroke-width="1" stroke-linecap="round"/>
+<text x="720.0" y="480.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#F2B544" text-anchor="start" letter-spacing="1.4">CHECK</text>
+<text x="720.0" y="508.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#F5F1E8" text-anchor="start">Lips stay sharp until</text>
+<text x="720.0" y="527.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#F5F1E8" text-anchor="start">the line ends</text>
+<text x="958.0" y="562.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="11" font-weight="500" fill="#AEB9C8" text-anchor="end">python scripts/search_effects.py "rack focus"</text>
+</svg>
