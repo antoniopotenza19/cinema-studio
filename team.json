@@ -46,8 +46,8 @@
     {
       "id": "live-action",
       "group": "image",
-      "description": "Plans and runs live-action shoots.",
-      "delivers": "Shoot plan, camera settings and footage"
+      "description": "Plans live-action shoots and guided AI video.",
+      "delivers": "Shoot plan, footage or clips, with provenance"
     },
     {
       "id": "editor",

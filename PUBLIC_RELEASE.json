@@ -1,9 +1,9 @@
 {
   "format": "public_release_v2",
   "name": "cinema-studio",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "source_commit": "c5071f7848ce106915bca39fe202e75a0a630662",
-  "source_note": "public English export of the main branch; documentation reduced to README.md, effects catalog converted to CSV, figures regenerated",
+  "source_note": "public English edition: the Cinema Studio skill with its guides, prompt library, effects catalog, scripts and figures",
   "git_history_included": false,
   "files": [
     {
@@ -23,8 +23,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "b8301782ac0996002f99dddbab8b458f1260d039d8af7bcabfd8048995ba9c42",
-      "bytes": 14808
+      "sha256": "bb0a114aa888481d9d98d7eafb687dc5699fbd0aeb8bdee4efa94df8ddeb62e2",
+      "bytes": 18258
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "a9227cda04b1ee1424070e8bb0e87274b0a9b53de2d660f790b7b37d0c5cb78c",
+      "bytes": 6332
     },
     {
       "path": "camera_test.json",
@@ -33,13 +38,13 @@
     },
     {
       "path": "docs/build_figures.py",
-      "sha256": "a586e57e6ca6d8b2ecf2d2157570a8ac25052ab343ab6d1c0350b4380024c366",
-      "bytes": 32306
+      "sha256": "0d41235833913b66c88aae1887509533f8e37892fe6672435a049ed9a1a9ff55",
+      "bytes": 40346
     },
     {
       "path": "docs/images/banner.svg",
-      "sha256": "d94589114ae3798da81850082331e1694dfe656c6a2cee07eb08867b1c83c2be",
-      "bytes": 19771
+      "sha256": "a93ed65487563add6f50925c21fa9a3f2477367e2d568d3df1b57c322c245d6a",
+      "bytes": 32654
     },
     {
       "path": "docs/images/diagram-checks.svg",
@@ -53,23 +58,28 @@
     },
     {
       "path": "docs/images/diagram-paths.svg",
-      "sha256": "f4e4711f5f9f33d4aa1396ce72eebcb04103dde62b451364d9099f2ad8acc734",
-      "bytes": 13786
+      "sha256": "38c3d25baf15e4adfd513673c5b288d73a97b637a67721c0ab32a9b3ef5cfa62",
+      "bytes": 16406
     },
     {
       "path": "docs/images/diagram-process.svg",
-      "sha256": "927f0fcf5c91f2d0cc79a827039b76b1453a8b7c7172340f93cf4118f8809db8",
-      "bytes": 19654
+      "sha256": "0b70dce4d458ccaef62fd8ff040ff4b9cb1222ff48705c81e431da9d788e71c7",
+      "bytes": 19640
     },
     {
       "path": "docs/images/diagram-roles.svg",
-      "sha256": "2e35293865fa613f3b419873f19bb4d69439ec2cfe89a4ff8ea83ea263097816",
-      "bytes": 21127
+      "sha256": "11c587f9358c30121ca64733d9155a67afd8fdd46f38db166fb0ba6357d45616",
+      "bytes": 21132
+    },
+    {
+      "path": "docs/images/diagram-skill.svg",
+      "sha256": "4e95db0335ee68e2eb780b3563a0bbc9292af05e377f4ece532e5d96f6442869",
+      "bytes": 13611
     },
     {
       "path": "docs/images/diagram-tools.svg",
-      "sha256": "a32d0586e8d5bad550b6f8480a4af62ef809b3745de34532c3a2cd9aa55113f9",
-      "bytes": 22829
+      "sha256": "fa25ab58017975eb0c200b0a18497d9bfe517e16a8b4ff57e9b92245b0c42afb",
+      "bytes": 26462
     },
     {
       "path": "effects/effects.csv",
@@ -82,6 +92,61 @@
       "bytes": 74
     },
     {
+      "path": "prompts/library.md",
+      "sha256": "1922fe84021c6a1d1edb7fa1e294dbecdbdd68b01e0e540cc24836bccba4d808",
+      "bytes": 5538
+    },
+    {
+      "path": "references/ai-video.md",
+      "sha256": "781a773d400c723d81b1af0c9d099f6f8ef101bb085c6ba55704ddbf35e38fda",
+      "bytes": 3205
+    },
+    {
+      "path": "references/blender.md",
+      "sha256": "2c93a4af6009e923b710433f2d81ac9749ff059028f34367acc9a5cc7b040ca6",
+      "bytes": 3778
+    },
+    {
+      "path": "references/capture.md",
+      "sha256": "17bc4b24eff055dcff6c9862959627ced2ea595d99d0e59bf3941c15ab158714",
+      "bytes": 1640
+    },
+    {
+      "path": "references/interview.md",
+      "sha256": "6351bb263aebeb172d95a47262dae9fcf5c225053f95fff506b95802fb0c1bfd",
+      "bytes": 2269
+    },
+    {
+      "path": "references/lessons.md",
+      "sha256": "cec3f664c1df3543987a8260a3f2eeb29bd1f17c517962f6a7db03966d68a949",
+      "bytes": 1942
+    },
+    {
+      "path": "references/qa.md",
+      "sha256": "23483c168d42fd1540013c24154ef9c455db33face9d0c7eb398c2aa2dca993f",
+      "bytes": 1563
+    },
+    {
+      "path": "references/reels.md",
+      "sha256": "1c28fd1e6c5b7be918dfb6b824fef5e4652718a2fe0637bf330030fb624a5676",
+      "bytes": 3688
+    },
+    {
+      "path": "references/roles.md",
+      "sha256": "5edc8305e7fc24a72e492063cf50306492d0da258e86ca2ee39a219357035e6b",
+      "bytes": 2383
+    },
+    {
+      "path": "references/sound.md",
+      "sha256": "99f3bbc03afc76410ab0782a6f884da0ffb8371d242747a9255b5d67585b17eb",
+      "bytes": 1508
+    },
+    {
+      "path": "references/workflow.md",
+      "sha256": "ae7d8cb8021dc4beb53dc6e7097cc253cfb145a5fc8cbd938893daa310b916d3",
+      "bytes": 3378
+    },
+    {
       "path": "scripts/check_camera.py",
       "sha256": "cbd305afe1a5e31174e77381632391b7485a440c0a9bfa8fc59b41b2f98051ca",
       "bytes": 914
@@ -90,6 +155,11 @@
       "path": "scripts/check_export.py",
       "sha256": "151f110c17838d39eb76a778d7dac421a7192610811ab541da1a3de65456f5cd",
       "bytes": 1622
+    },
+    {
+      "path": "scripts/check_skill.py",
+      "sha256": "21d9ed2d07c37cc7326a64dfdbd676c4ad87b75ef93d9d50cad092b06fe6980c",
+      "bytes": 2591
     },
     {
       "path": "scripts/search_effects.py",
@@ -103,8 +173,18 @@
     },
     {
       "path": "team.json",
-      "sha256": "76f3e1ec95dc05252d58dd160496cbc24d57d85c130e8a3588d144e4dcfaf241",
-      "bytes": 2290
+      "sha256": "831b93ac1bf95c9f3470f0e1f59ff38abd8a306cc8726f59010f3d4075c9ac82",
+      "bytes": 2307
+    },
+    {
+      "path": "templates/PREFERENCES.md",
+      "sha256": "200abe30ce32ee851ff1e18f2dff2b14e7ae2ea9e158c3e8542142c60afa0b8c",
+      "bytes": 358
+    },
+    {
+      "path": "templates/brief.md",
+      "sha256": "c9b1f2321c3adec30eaf65e77cd400ba6e778457393bf3c2d1ffe183789c4f95",
+      "bytes": 765
     }
   ],
   "license": "MIT"

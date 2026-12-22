@@ -1,38 +1,94 @@
 <p align="center">
-  <img src="docs/images/banner.svg" alt="Cinema Studio: from the director's interview to a verifiable sequence" width="100%">
+  <img src="docs/images/banner.svg" alt="Cinema Studio, a filmmaking skill for Claude Code: a line sweeps across the frame and turns the grey-box scene into the finished shot" width="100%">
 </p>
 
 <p align="center">
+  <a href="SKILL.md"><img src="https://img.shields.io/badge/Claude_Code-skill-F2B544?style=flat-square&logo=claude&logoColor=white" alt="Claude Code skill"></a>
   <img src="https://img.shields.io/badge/Blender-5.3-F28C38?style=flat-square&logo=blender&logoColor=white" alt="Blender 5.3">
   <img src="https://img.shields.io/badge/Python-3.11+-79A6DA?style=flat-square&logo=python&logoColor=white" alt="Python 3.11+">
   <img src="https://img.shields.io/badge/FFmpeg-ffprobe-4FC1A6?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg and ffprobe">
-  <img src="https://img.shields.io/badge/license-MIT-F2B544?style=flat-square" alt="MIT license">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-8D9AAC?style=flat-square" alt="MIT license"></a>
 </p>
 
 # Cinema Studio
 
-A small, practical toolkit for taking a film, a commercial, a reel or a product demo **from the director's interview to a verifiable sequence**. You test the action in a grey-box Blender scene before committing to a final render, pick the technique shot by shot (live action, Blender render or capture of a web 3D viewer), and close every export with measurable checks.
+**A film crew inside Claude Code.** Describe the reel, commercial, product film or demo you have in mind. The skill interviews you like a director, writes the shots, tests them in a grey-box Blender scene, and takes the approved version through render, edit, sound and a measured final check.
 
-It includes eleven crew roles, a catalog of 100 cinematography and effects techniques, a Blender timeline generator, and camera and export checks, tested with Blender 5.3.0, Python 3.11 and FFmpeg.
+Test the shot in grey. Render once.
 
-> [!IMPORTANT]
-> The owner decides. Nothing here spends money, calls outside services or publishes anything on its own. Budget, outside services and publishing each need an explicit decision.
-
-**Contents:** [Why](#why) · [Process](#process) · [Team](#team) · [Techniques](#choosing-a-technique) · [Effects catalog](#effects-catalog) · [Tools](#tools) · [Getting started](#getting-started) · [Checks](#checks) · [Structure](#repository-structure) · [Code](#where-to-start-in-the-code) · [Limits](#limits) · [License](#license-and-credits)
+**Contents:** [Install](#install) · [Ask for](#what-to-ask-for) · [How it works](#how-it-works) · [Why](#why) · [Process](#process) · [Team](#team) · [Techniques](#choosing-a-technique) · [Effects](#effects-catalog) · [Tools](#tools) · [Scripts](#using-the-scripts) · [Checks](#checks) · [Structure](#repository-structure) · [Limits](#limits) · [License](#license-and-credits)
 
 ---
+
+## Install
+
+Clone the repository into your Claude Code skills folder. The folder name becomes the command.
+
+**macOS and Linux**
+
+```sh
+git clone https://github.com/antoniopotenza19/cinema-studio.git ~/.claude/skills/cinema-studio
+```
+
+**Windows (PowerShell)**
+
+```powershell
+git clone https://github.com/antoniopotenza19/cinema-studio.git "$HOME\.claude\skills\cinema-studio"
+```
+
+Open a new Claude Code session in your project folder and type `/cinema-studio`, or just describe the video you want. To update, run `git pull` inside the skill folder.
+
+[Blender](https://www.blender.org/download/) 5.3, Python 3.11 or later and [FFmpeg](https://ffmpeg.org/download.html) are needed for the 3D scenes and the checks. The interview, the shot list, the prompts and the effects catalog work without them.
+
+## What to ask for
+
+| Say something like | You get |
+| --- | --- |
+| *"Make a 15-second reel that presents our espresso machine."* | a short interview, a treatment, a shot table, then the grey-box test |
+| *"Break down this reel and tell me how to make one like it for my product."* | hook, shots, camera, light and sound, plus what can be rebuilt and what cannot |
+| *"The camera move feels fake. Fix it."* | the curve, the easing or the lens that causes it, and a new playblast |
+| *"Give me two prompts for this scene, using my Blender clip as the guide."* | two complete prompts with one difference, and a recommendation |
+| *"Which effect hides this cut?"* | techniques from the catalog, when to use them and how to check them |
+| *"Is this export ready to publish?"* | a measured report, and a list of what still needs an eye |
+
+## How it works
+
+<p align="center">
+  <img src="docs/images/diagram-skill.svg" alt="An example session on the left and the five approval gates on the right: story, grey box, look, spend, release" width="100%">
+  <br><sub>The conversation is an example. The gates are always the same five.</sub>
+</p>
+
+> [!IMPORTANT]
+> You are the owner. The skill is instructed to ask before it spends money, uses an outside service, installs a tool or publishes anything, and one yes covers one action.
+
+[`SKILL.md`](SKILL.md) is the short page Claude reads first. It opens a guide only when the step needs it:
+
+| Guide | What is inside |
+| --- | --- |
+| [Interview](references/interview.md) | the few questions that change the film, and the test a story must pass |
+| [Workflow](references/workflow.md) | the whole production, step by step, with the project folder |
+| [Reels](references/reels.md) | reference breakdown, vertical format, four ways to show the work |
+| [Blender](references/blender.md) | grey box, camera, dark-studio light, materials, final render |
+| [AI video](references/ai-video.md) | grey-box clip as a guide, prompts, cost control |
+| [Prompt library](prompts/library.md) | eight templates and a filled-in pair |
+| [Viewer capture](references/capture.md) | repeatable capture of web 3D, native C++ previs |
+| [Sound](references/sound.md) | layers, voice, licenses, loudness |
+| [Delivery check](references/qa.md) | what is measured, what is watched, how to report |
+| [Roles](references/roles.md) · [Lessons](references/lessons.md) | eleven points of view, and mistakes already paid for |
+
+Templates for a new project: [brief](templates/brief.md) and [preferences](templates/PREFERENCES.md).
 
 ## Why
 
 - **A render spent on a muddled idea is wasted.** Test the action first with cubes, silhouettes and a camera, then lock timing and poses. The final render starts from a shot that already works.
-- **Every shot has its own technique.** A product must stay faithful, a street can be filmed, an interface is captured live. Mixing techniques is fine; confusing them is not.
+- **Every shot has its own technique.** A product must stay faithful, a street can be filmed, an interface is captured live, a crowd can be generated. Mixing techniques is fine; confusing them is not.
 - **Direction comes before tools.** The first result is a shared understanding: the story as the viewer feels it, the emotion to leave behind, the turning point. Technical questions come only when they change the result.
 
 ## Process
 
 <p align="center">
   <img src="docs/images/diagram-process.svg" alt="Six-step process: brief, direction, previs, render, edit, QA" width="100%">
-  <br><sub>The diamonds mark the owner's decisions. The dashed arrow is the way back to the grey-box set when the movement is wrong.</sub>
+  <br><sub>The amber diamonds mark the owner's decisions. The dashed arrow is the way back to the grey-box set when the movement is wrong.</sub>
 </p>
 
 | Step | What it produces | Roles and files |
@@ -40,11 +96,11 @@ It includes eleven crew roles, a catalog of 100 cinematography and effects techn
 | 01 Brief | the story as the viewer feels it, one to three questions at a time, a brief sheet | `director` |
 | 02 Direction | treatment with observable actions, `shotlist.json`, silent animatic | `director` |
 | 03 Previs | grey-box scene, locked camera and timing, markers, playblast | `blender` · [`scripts/timeline.py`](scripts/timeline.py) · [`scripts/check_camera.py`](scripts/check_camera.py) |
-| 04 Render | live action, physical render or viewer capture, with sources logged | `look` · `live-action` · `web-capture` |
+| 04 Render | live action, physical render, viewer capture or guided AI video, with sources logged | `look` · `live-action` · `web-capture` |
 | 05 Edit and sound | master, recomposed vertical version, separate stems at 48 kHz | `editor` · `sound` |
 | 06 QA | report with expected, observed, evidence and unverified parts | `qa` · [`scripts/check_export.py`](scripts/check_export.py) |
 
-The owner decides three times: creative choices after the interview, budget and outside services before rendering, publishing after QA. If the problem is in the movement, go back to the grey-box set rather than re-rendering.
+The owner approves the story, the grey box, the look, any spending and the release. If the problem is in the movement, go back to the grey-box set rather than re-rendering.
 
 ## Team
 
@@ -53,7 +109,7 @@ The owner decides three times: creative choices after the interview, budget and 
   <br><sub>Each card shows the role id used in <code>team.json</code>, what the role does and what it hands back.</sub>
 </p>
 
-The roles are working profiles, not automated processes. [`team.json`](team.json) lists them with their group, responsibility and deliverable. Each role reads the brief, works on the files it is given and hands back files, checks and known limits.
+The roles are points of view the skill takes on the same film, not separate programs. [`team.json`](team.json) lists them with their group, responsibility and deliverable; the [profiles](references/roles.md) explain how each one works. Each role reads the brief, works on the files it is given and hands back files, checks and known limits.
 
 | Role | Group | Delivers |
 | --- | --- | --- |
@@ -64,7 +120,7 @@ The roles are working profiles, not automated processes. [`team.json`](team.json
 | `native-previs` | scene | fixed-step native previs, pixel error report |
 | `web-capture` | scene | repeatable capture of a Three.js/WebGPU viewer |
 | `look` | image | lighting, PBR materials, EXR passes and composite |
-| `live-action` | image | shoot plan, camera settings and footage |
+| `live-action` | image | shoot plan, footage or AI clips, with provenance |
 | `editor` | delivery | edit, audio cues, delivery formats |
 | `sound` | delivery | sound event list, voice, mix and separate stems |
 | `qa` | delivery | independent check of every export |
@@ -72,12 +128,12 @@ The roles are working profiles, not automated processes. [`team.json`](team.json
 ## Choosing a technique
 
 <p align="center">
-  <img src="docs/images/diagram-paths.svg" alt="Choosing the technique for each shot: four questions, four techniques" width="100%">
-  <br><sub>Read from the top: the first "yes" picks the technique. A film can use all four, one per shot.</sub>
+  <img src="docs/images/diagram-paths.svg" alt="Choosing the technique for each shot: five questions, five techniques" width="100%">
+  <br><sub>Read from the top: the first "yes" picks the technique. A film can mix them, one per shot.</sub>
 </p>
 
 > [!NOTE]
-> Every shot keeps its provenance: what was filmed, what was rendered and what was captured. A rendered shot is never presented as live footage of a real place.
+> Every shot keeps its provenance: what was filmed, rendered, captured or generated. A synthetic shot is never presented as live footage of a real place.
 
 ## Effects catalog
 
@@ -103,7 +159,7 @@ Every word in a query must appear in the same entry. Start from the emotion, the
   <br><sub>Status at the time of this release. Licenses are indicative.</sub>
 </p>
 
-**Tested** means the tool was run with this project. **Documented** means it was read at the source and described, but not yet run here. **Needs approval** requires a decision from the owner. None of these is a hard dependency: Blender, Python and FFmpeg are enough for the local checks.
+**Tested** means the tool was run with this project. **Documented** means it was read at the source and described, but not yet run here. **Needs approval** is a paid service and requires a decision from the owner. None of these is a hard dependency: Blender, Python and FFmpeg are enough for the local checks.
 
 <details>
 <summary><b>Text version of the tree</b></summary>
@@ -122,28 +178,31 @@ cinema-studio
 │   ├── Remotion ................ programmable graphics               own license  documented
 │   ├── Whisper ................. speech transcription                MIT          documented
 │   └── Filmsupply .............. stock footage                       paid         needs approval
-└── Sound
-    └── Mixkit .................. effects for a first listen          Mixkit       documented
+├── Sound
+│   └── Mixkit .................. effects for a first listen          Mixkit       documented
+└── AI video and voice
+    ├── Seedance ................ guided video clips                  paid         needs approval
+    └── ElevenLabs .............. synthetic voices                    paid         needs approval
 ```
 
 </details>
 
 Licenses are indicative: before importing anything, pin the commit, the version, and the license of the code and assets.
 
-## Getting started
+## Using the scripts
 
-You need [Blender](https://www.blender.org/download/) 5.3, Python 3.11 or later and [FFmpeg](https://ffmpeg.org/download.html) (for `ffprobe`), all on your `PATH`. The scripts use only the Python standard library and Blender's bundled `bpy`.
+The skill runs these for you, and they also work on their own. Run them from the repository root with `blender`, `python` and `ffprobe` on your `PATH`; on macOS the command may be `python3`. They use only the Python standard library and Blender's bundled `bpy`.
 
 ```sh
-git clone https://github.com/antoniopotenza19/cinema-studio.git
-cd cinema-studio
 python scripts/search_effects.py --check     # no Blender needed
+python scripts/check_skill.py                # no Blender needed
 blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P scripts/timeline.py -- example.json test.blend
 ```
 
 | Output | Meaning |
 | --- | --- |
 | `100 valid entries` | the effects catalog is complete and every technique name is unique |
+| `PASS … guides … links 11 roles` | every guide, link and role of the skill is in place |
 | `PASS 120 frames 3 markers` | `test.blend` was saved, reopened and holds the three markers of `example.json` |
 | `Requires background mode and a new .blend output path` | `test.blend` already exists: delete it or pick a new name |
 
@@ -160,15 +219,6 @@ blender -b --factory-startup --disable-autoexec --python-exit-code 1 -P scripts/
 | `fps` | integer, 1–240 | frame rate of the scene |
 | `duration` | seconds | the last frame is `round(duration × fps)` |
 | `events` | list of `[seconds, "name"]` | one marker at frame `1 + round(seconds × fps)`; names are unique and `0 ≤ seconds < duration` |
-
-A first run, step by step:
-
-1. **Brief.** Write down the story as the viewer should feel it, the emotion to leave, the turning point and the final frame. Keep decisions and assumptions apart.
-2. **Shot list.** For each shot note the observable action, the axis, the lens and the frame of each cut.
-3. **Timing plan.** Copy [`example.json`](example.json) and list your cues as `[seconds, "name"]` pairs, then build a marker timeline with `scripts/timeline.py`.
-4. **Grey-box previs.** Block out the scene in Blender with cubes and silhouettes, check the camera, and playblast before any final render.
-5. **Render and edit.** Pick the technique per shot with the diagram above, look up effects with `scripts/search_effects.py`, and edit.
-6. **QA.** Run `scripts/check_export.py` on every export and review it by eye at normal speed and frame by frame.
 
 ## Checks
 
@@ -202,6 +252,10 @@ python scripts/check_export.py FILE.mp4 1920x1080 30 1650 --audio
 
 ```text
 cinema-studio/
+├── SKILL.md                 # the skill: rules, gates, which guide to open
+├── references/              # ten guides, opened only when needed
+├── prompts/library.md       # eight prompt templates for video models
+├── templates/               # brief and preferences for a new project
 ├── team.json                # eleven crew roles: group, responsibility, deliverable
 ├── example.json             # marker plan: fps, duration, events
 ├── camera_test.json         # camera path used by check_camera.py
@@ -211,6 +265,7 @@ cinema-studio/
 │   ├── timeline.py          # Blender markers from JSON, saved to a new .blend
 │   ├── check_camera.py      # camera test in a temporary scene
 │   ├── check_export.py      # read-only export check with ffprobe
+│   ├── check_skill.py       # skill header, links and roles
 │   └── search_effects.py    # search and validate the effects catalog
 ├── docs/
 │   ├── build_figures.py     # regenerates the figures: python docs/build_figures.py
@@ -222,16 +277,18 @@ cinema-studio/
 
 | Entry point | Role |
 | --- | --- |
+| [`SKILL.md`](SKILL.md) | what Claude reads first |
 | [`scripts/timeline.py`](scripts/timeline.py) | JSON plan to Blender timeline markers, saved and reopened in a new `.blend` |
 | [`scripts/check_camera.py`](scripts/check_camera.py) | camera crossing test built from [`camera_test.json`](camera_test.json) |
 | [`scripts/check_export.py`](scripts/check_export.py) | read-only delivery check on decoded frame timestamps |
 | [`scripts/search_effects.py`](scripts/search_effects.py) | search and validation of [`effects/effects.csv`](effects/effects.csv) |
+| [`scripts/check_skill.py`](scripts/check_skill.py) | header, links and roles of the skill, checked before every release |
 | [`docs/build_figures.py`](docs/build_figures.py) | every figure in this README, standard library only |
 | [`team.json`](team.json) | the eleven roles, their groups and deliverables |
 
 ## Limits
 
-- This toolkit structures the work; it does not replace the owner's choices or guarantee a creative result.
+- The skill structures the work; it does not replace the owner's choices or guarantee a creative result. Instructions guide the model, they are not a lock: read what it is about to do before you approve it.
 - Tools marked *documented* or *untested* were read at the source, not run with this project.
 - Prices and terms of outside services change often. Check the official page before every quote.
 - The automated checks verify format, timing and known samples. Legibility, continuity and image quality still need a review by eye.
@@ -239,6 +296,6 @@ cinema-studio/
 
 ## License and credits
 
-By **Antonio Potenza**. Text, scripts, catalog and figures are released under the [MIT license](LICENSE).
+By **Antonio Potenza**. The skill, text, scripts, catalog and figures are released under the [MIT license](LICENSE).
 
 The figures are generated by [`docs/build_figures.py`](docs/build_figures.py). The tools mentioned belong to their respective authors and remain subject to their own licenses and terms of use.

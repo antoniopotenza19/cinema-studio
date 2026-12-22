@@ -60,7 +60,7 @@
 <text x="724.0" y="393.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#73839A" text-anchor="start" letter-spacing="1.6">RENDER</text>
 <text x="696.0" y="421.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#F5F1E8" text-anchor="start">The shortest path</text>
 <circle cx="700.0" cy="443.5" r="2.5" fill="#A68AD6"/>
-<text x="710.0" y="448.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#AEB9C8" text-anchor="start">Live action, render or capture</text>
+<text x="710.0" y="448.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#AEB9C8" text-anchor="start">Film, capture, render or guided AI</text>
 <circle cx="700.0" cy="464.5" r="2.5" fill="#A68AD6"/>
 <text x="710.0" y="469.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#AEB9C8" text-anchor="start">One main technique per scene</text>
 <circle cx="700.0" cy="485.5" r="2.5" fill="#A68AD6"/>
@@ -101,12 +101,12 @@
 <text x="109.3" y="527.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="11" font-weight="500" fill="#4FC1A6" text-anchor="middle">check_export.py</text>
 <rect x="174.6" y="512.0" width="31.4" height="22.0" rx="11.0" fill="#4FC1A6" fill-opacity="0.13" stroke="#4FC1A6" stroke-width="1" stroke-opacity="0.55"/>
 <text x="190.4" y="527.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="11" font-weight="500" fill="#4FC1A6" text-anchor="middle">qa</text>
-<line x1="325.0" y1="197.0" x2="351.0" y2="197.0" stroke="#F2B544" stroke-width="1.8" stroke-linecap="round" marker-end="url(#a-amber)"/>
-<polygon points="338.5,191.0 344.5,197.0 338.5,203.0 332.5,197.0" fill="#F2B544" stroke="#0C121B" stroke-width="2"/>
-<line x1="648.0" y1="197.0" x2="674.0" y2="197.0" stroke="#38506A" stroke-width="1.8" stroke-linecap="round" marker-end="url(#a-line2)"/>
+<line x1="325.0" y1="197.0" x2="351.0" y2="197.0" stroke="#38506A" stroke-width="1.8" stroke-linecap="round" marker-end="url(#a-line2)"/>
+<line x1="648.0" y1="197.0" x2="674.0" y2="197.0" stroke="#F2B544" stroke-width="1.8" stroke-linecap="round" marker-end="url(#a-amber)"/>
+<polygon points="659.5,191.0 665.5,197.0 659.5,203.0 653.5,197.0" fill="#F2B544" stroke="#0C121B" stroke-width="2"/>
 <line x1="793.0" y1="293.0" x2="793.0" y2="358.0" stroke="#F2B544" stroke-width="1.8" stroke-linecap="round" marker-end="url(#a-amber)"/>
 <polygon points="793.0,320.0 799.0,326.0 793.0,332.0 787.0,326.0" fill="#F2B544" stroke="#0C121B" stroke-width="2"/>
-<text x="777.0" y="330.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#AEB9C8" text-anchor="end">budget and outside services approved</text>
+<text x="777.0" y="330.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#AEB9C8" text-anchor="end">movement, look and budget approved</text>
 <line x1="853.0" y1="359.0" x2="853.0" y2="294.0" stroke="#EC7A5C" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="5 5" marker-end="url(#a-coral)"/>
 <text x="865.0" y="323.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#EC7A5C" text-anchor="start">wrong movement:</text>
 <text x="865.0" y="338.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#EC7A5C" text-anchor="start">back to the set</text>
@@ -115,6 +115,6 @@
 <line x1="177.0" y1="551.0" x2="177.0" y2="574.0" stroke="#F2B544" stroke-width="1.8" stroke-linecap="round" marker-end="url(#a-amber)"/>
 <rect x="32.0" y="578.0" width="936.0" height="40.0" rx="10" fill="#F2B544" fill-opacity="0.08" stroke="#F2B544" stroke-width="1" stroke-opacity="0.45"/>
 <polygon points="56.0,592.0 62.0,598.0 56.0,604.0 50.0,598.0" fill="#F2B544" stroke="#0C121B" stroke-width="2"/>
-<text x="72.0" y="603.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F5F1E8" text-anchor="start">The owner decides: creative choices, budget and outside services, publishing.</text>
+<text x="72.0" y="603.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F5F1E8" text-anchor="start">The owner decides: story, movement, look, budget and release.</text>
 <text x="952.0" y="603.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="end">delivery: master, versions, sources, licenses, limits</text>
 </svg>

@@ -83,10 +83,10 @@
 <line x1="518.0" y1="416.0" x2="526.0" y2="416.0" stroke="#A68AD6" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.5"/>
 <rect x="526.0" y="366.0" width="208.0" height="100.0" rx="10" fill="#101A26" stroke="#38506A" stroke-width="1.2" filter="url(#sh)"/>
 <text x="540.0" y="388.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="11.5" font-weight="700" fill="#A68AD6" text-anchor="start">live-action</text>
-<text x="540.0" y="408.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F5F1E8" text-anchor="start">Live-action shoots</text>
-<text x="540.0" y="427.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Locations, permits, lenses,</text>
-<text x="540.0" y="442.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">white balance and sound</text>
-<text x="540.0" y="458.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="11" font-weight="500" fill="#73839A" text-anchor="start">→ footage · notes</text>
+<text x="540.0" y="408.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F5F1E8" text-anchor="start">Shoots and AI video</text>
+<text x="540.0" y="427.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">Permits, lenses, reference</text>
+<text x="540.0" y="442.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#AEB9C8" text-anchor="start">clips, provenance and cost</text>
+<text x="540.0" y="458.0" font-family="'JetBrains Mono', 'Cascadia Mono', Consolas, Menlo, monospace" font-size="11" font-weight="500" fill="#73839A" text-anchor="start">→ footage · records</text>
 <line x1="863.0" y1="186.0" x2="863.0" y2="202.0" stroke="#38506A" stroke-width="1.6" stroke-linecap="round" marker-end="url(#a-line2)"/>
 <rect x="750.0" y="206.0" width="226.0" height="34.0" rx="10" fill="#4FC1A6" fill-opacity="0.12" stroke="#4FC1A6" stroke-width="1.2" stroke-opacity="0.6"/>
 <text x="863.0" y="228.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#4FC1A6" text-anchor="middle" letter-spacing="1.8">DELIVERY</text>
