@@ -23,8 +23,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "bb0a114aa888481d9d98d7eafb687dc5699fbd0aeb8bdee4efa94df8ddeb62e2",
-      "bytes": 18258
+      "sha256": "cc0813f24f8cd2c9fc7e37b39e522aaf31c95dc4a827c6f1a8a15a9e9a8ce9fd",
+      "bytes": 18524
     },
     {
       "path": "SKILL.md",
@@ -37,49 +37,64 @@
       "bytes": 301
     },
     {
+      "path": "docs/archivo-OFL.txt",
+      "sha256": "108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b",
+      "bytes": 4388
+    },
+    {
+      "path": "docs/archivo.json",
+      "sha256": "911ec50b627c0d78c50e9c59636e54c1e5f04c1580d4410add7b455690cb60eb",
+      "bytes": 22887
+    },
+    {
+      "path": "docs/blueprint.py",
+      "sha256": "835a2cb5c5bf950d9a2e21a90f20a06bf39dd9a68c244466fea69ae138461263",
+      "bytes": 11748
+    },
+    {
       "path": "docs/build_figures.py",
-      "sha256": "0d41235833913b66c88aae1887509533f8e37892fe6672435a049ed9a1a9ff55",
-      "bytes": 40346
+      "sha256": "67ef8f220c90b24789b9d29d02454d2ed1f0c655494cd697fedf26fe339602c3",
+      "bytes": 20465
     },
     {
       "path": "docs/images/banner.svg",
-      "sha256": "a93ed65487563add6f50925c21fa9a3f2477367e2d568d3df1b57c322c245d6a",
-      "bytes": 32654
+      "sha256": "8766dae49e4ef0152718068d430d2ebcd2e9f2e9f9e2b0199eecc2405c8f1871",
+      "bytes": 28705
     },
     {
       "path": "docs/images/diagram-checks.svg",
-      "sha256": "a71757f333668da6a9fed5f452006085ee1102fa1c811a31709ccfc01477a029",
-      "bytes": 18616
+      "sha256": "3a756cf92861555cea0942a15c3d698401d20ad1793864feac2ccccde0889694",
+      "bytes": 34619
     },
     {
       "path": "docs/images/diagram-effects.svg",
-      "sha256": "5e4cd145b030e7844d480f611afbce063d544faaaba3febd3bf4e7d317388855",
-      "bytes": 22642
+      "sha256": "a584e32485fea54782aed2fb8d38fb3dab52a391995c2f848803e09f62bc40db",
+      "bytes": 30806
     },
     {
       "path": "docs/images/diagram-paths.svg",
-      "sha256": "38c3d25baf15e4adfd513673c5b288d73a97b637a67721c0ab32a9b3ef5cfa62",
-      "bytes": 16406
+      "sha256": "54b0b155dc0987a43655bbe1787c42cebaee50cc8ea065b47128ed8c73896377",
+      "bytes": 29970
     },
     {
       "path": "docs/images/diagram-process.svg",
-      "sha256": "0b70dce4d458ccaef62fd8ff040ff4b9cb1222ff48705c81e431da9d788e71c7",
-      "bytes": 19640
+      "sha256": "9a78a45959faf28e3b879bd49dfb7c6f80538a9996441dd9ef4154fd2de1e066",
+      "bytes": 30825
     },
     {
       "path": "docs/images/diagram-roles.svg",
-      "sha256": "11c587f9358c30121ca64733d9155a67afd8fdd46f38db166fb0ba6357d45616",
-      "bytes": 21132
+      "sha256": "4236a43db9655144e7bacfa028d89022e5a66641ec01e234199766646118d8bd",
+      "bytes": 33430
     },
     {
       "path": "docs/images/diagram-skill.svg",
-      "sha256": "4e95db0335ee68e2eb780b3563a0bbc9292af05e377f4ece532e5d96f6442869",
-      "bytes": 13611
+      "sha256": "f9469314dfd148ee51015f7ea246e9ff67b327a2fa5e024b9aadf76c2da5add7",
+      "bytes": 29635
     },
     {
       "path": "docs/images/diagram-tools.svg",
-      "sha256": "fa25ab58017975eb0c200b0a18497d9bfe517e16a8b4ff57e9b92245b0c42afb",
-      "bytes": 26462
+      "sha256": "80d6d46a4ce986dcd0bd4946435134b728d9a98ba6a61471aee888e43de07304",
+      "bytes": 31250
     },
     {
       "path": "effects/effects.csv",
